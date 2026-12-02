@@ -45,5 +45,5 @@ owner: bohdantanasov (most confirmed records) · records: 7 (7 confirmed) · rul
   why: Review remark on infrastructure#169 (PRO-10028) flagged this gap; the follow-up fix only documented the deploy principal as a party that can decrypt (docs/platform-integrations-stack.md:35-43, PlatformIntegrationsStack.cs:81-83) but left the PassRole statement itself unscoped (CommonResourcesStack.cs:895-908, :1499-1507).
   do: Add an `iam:PassedToService` condition (or split the partner-access role ARNs into a separate, scoped policy) before granting further roles via `policy-lambda-sam-deploy`.
   guarded: no test yet
-  where: infrastructure:src/Prosight.Infrastructure/Stacks/CommonResourcesStack.cs:908
+  where: infrastructure:src/Prosight.Infrastructure/Stacks/CommonResourcesStack.cs:1020
   PRO-10028
